@@ -1,6 +1,6 @@
 # The Base Functions Quickly Explained
 
-_* non-mandatory-input_
+_* non-mandatory-input (you can leave these blank)_
 
 _**Pr** Uses Promise_
 
