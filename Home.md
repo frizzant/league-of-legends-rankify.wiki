@@ -1,1 +1,1 @@
-# Welcome to the league-of-legends-rankify wiki!
+Welcome to the league-of-legends-rankify wiki!
