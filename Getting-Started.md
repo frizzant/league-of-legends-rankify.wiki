@@ -1,4 +1,4 @@
-# Copy the Script
+## Copy the Script
 
 Simply copy the `lol-rankify.js` file to your sinusbot scripts folder.
 Alternatively you can use npm.
